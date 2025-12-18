@@ -1,0 +1,419 @@
+[gd_scene load_steps=22 format=3 uid="uid://fkr6ry32brn6"]
+
+[ext_resource type="PackedScene" uid="uid://dh6n0q2c804ak" path="res://src/assects/Lowpoly Dungeon Pack/FBX/floor 1.fbx" id="1_g040q"]
+[ext_resource type="PackedScene" uid="uid://b2lixxj8gqaty" path="res://src/assects/Lowpoly Dungeon Pack/FBX/wall 1.fbx" id="4_l7kym"]
+[ext_resource type="PackedScene" uid="uid://d1e18lgoisblf" path="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/gltf/wall_doorway.gltf" id="5_l7kym"]
+[ext_resource type="PackedScene" uid="uid://btvdkl57libdj" path="res://src/assects/Lowpoly Dungeon Pack/FBX/wall corner.fbx" id="5_wo7ye"]
+[ext_resource type="PackedScene" uid="uid://bs414lp1a36xx" path="res://src/scenes/character_body_3d.tscn" id="5_wyvyr"]
+[ext_resource type="PackedScene" uid="uid://kwuulsa67tk0" path="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/fbx/ceiling_tile.fbx" id="6_hb0vp"]
+[ext_resource type="PackedScene" uid="uid://d3tv4mk0ujnwx" path="res://src/scenes/enemigos_3d.tscn" id="7_l7kym"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g040q"]
+size = Vector3(1.8444824, 0.1270752, 6.135437)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hb0vp"]
+size = Vector3(8.889965, 2.1123352, 1.0734863)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wyvyr"]
+size = Vector3(1.7192383, 0.045654297, 2.4730835)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_l7kym"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6c2d0"]
+size = Vector3(11.223877, 1.9976196, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_r8k38"]
+size = Vector3(17.491043, 1.9519043, 0.68652344)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dvfej"]
+size = Vector3(13.5625, 2.1039429, 0.8165283)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1h15r"]
+size = Vector3(9.350708, 1.8525391, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_htd1p"]
+size = Vector3(3.755127, 2.0454102, 0.76171875)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oy0vs"]
+size = Vector3(9.414059, 2.8364868, 1)
+
+[sub_resource type="Sky" id="Sky_wyvyr"]
+
+[sub_resource type="Environment" id="Environment_wo7ye"]
+background_mode = 1
+background_color = Color(1, 1, 1, 1)
+sky = SubResource("Sky_wyvyr")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fjqsu"]
+size = Vector3(3.4781494, 3.9164429, 1)
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_l7kym"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="floor 1" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1.2499945, 0, 0, 0, 1, 0, 0, 0, 1, 0.111741066, 0.8336842, 4.4583426)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="floor 1"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor 1/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.077026375, -0.029024065, -2.0833435)
+shape = SubResource("BoxShape3D_g040q")
+
+[node name="wall 1" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.012653284, 0, 0.99991995, 0, 1, 0, -0.99991995, 0, 0.012653284, -1.2265462, 0.7411226, 4.4723964)
+
+[node name="floor 2" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1.2789646, 0, 0, 0, 1, 0, 0, 0, 1, 0.10360485, 0.82561284, 2.4570792)
+
+[node name="floor 3" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1.2733431, 0, 0, 0, 1, 0, 0, 0, 1, 0.11074382, 0.8347824, 0.48616147)
+
+[node name="wall 2" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.015951628, 0, -0.99987274, 0, 1, 0, 0.99987274, 0, 0.015951628, 1.6442573, 0.7411226, 4.460602)
+
+[node name="wall 3" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.012653284, 0, 0.99991995, 0, 1, 0, -0.99991995, 0, 0.012653284, -1.2054452, 0.7411226, 2.4995298)
+
+[node name="wall 4" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.012653284, 0, 0.99991995, 0, 1, 0, -0.99991995, 0, 0.012653284, -1.1924282, 0.7310043, 0.51729345)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="wall 4"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall 4/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.620775, 1.0662858, -0.21205819)
+shape = SubResource("BoxShape3D_hb0vp")
+
+[node name="floor 4" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1.2182338, 0, 0, 0, 1, 0, 0, 0, 1.6109316, 0.05575788, 0.78117263, -2.066868)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="floor 4"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor 4/StaticBody3D"]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.99996525, 0, 0, 0, 0.9999998, 0.109130815, 0.03903258, -0.19662476)
+shape = SubResource("BoxShape3D_wyvyr")
+
+[node name="floor 5" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1.2233067, 0, 0, 0, 1, 0, 0, 0, 1, 0.060094476, 0.78117263, -4.489919)
+
+[node name="floor 6" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05428177, 0.74112266, -6.464098)
+
+[node name="floor 7" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.7938042, 1.9338818, 0.74112266, -6.181888)
+
+[node name="floor 8" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9116862, 0.74112266, -6.4806824)
+
+[node name="floor 9" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.888495, 0.74112266, -6.473568)
+
+[node name="floor 10" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8841372, 0.74112266, -8.455534)
+
+[node name="floor 11" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8876693, 0.74112266, -10.458006)
+
+[node name="floor 12" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8827612, 0.74112266, -12.432468)
+
+[node name="floor 13" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8909538, 0.74112266, -14.400918)
+
+[node name="floor 14" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8949311, 0.74112266, -8.480495)
+
+[node name="floor 15" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.03194, 0.74112266, -10.452048)
+
+[node name="floor 16" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9349536, 0.74112266, -12.297564)
+
+[node name="floor 17" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(2.9747477, 0, 0, 0, 1, 0, 0, 0, 3.0264263, -1.9289303, 0.74112266, -14.286972)
+
+[node name="floor 18" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05428177, 0.74112266, -8.312988)
+
+[node name="floor 20" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05428177, 0.74112266, -12.303383)
+
+[node name="floor 21" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1.602089, 0, 0, 0, 1, 0, 0, 0, 1, 0.05428177, 0.74104786, -10.31551)
+
+[node name="floor 22" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9518821, 0.74112266, -8.465245)
+
+[node name="floor 19" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.7226241, 1.9493803, 0.7515037, -10.102216)
+
+[node name="floor 25" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.9926522, 3.9124374, 0.74112266, -6.4796114)
+
+[node name="floor 26" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9304378, 0.74112266, -8.465245)
+
+[node name="floor 27" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9353075, 0.74112266, -10.438732)
+
+[node name="floor 28" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9395208, 0.74574244, -12.281805)
+
+[node name="floor 5" parent="floor 28" instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0034275055, -0.004619777, -1.9101639)
+
+[node name="floor 29" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 2.040597, 5.864, 0.74112266, -6.4796114)
+
+[node name="floor 30" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.882, 0.74112266, -8.465245)
+
+[node name="floor 31" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.88687, 0.74112266, -10.438732)
+
+[node name="floor 32" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8910832, 0.74574244, -12.281805)
+
+[node name="floor 5" parent="floor 32" instance=ExtResource("1_g040q")]
+transform = Transform3D(1.975247, 0, 0, 0, 1, 0, 0, 0, 3.6181614, 0.0034275055, -0.004619777, -1.9096947)
+
+[node name="floor 33" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.9385278, 7.8554487, 0.74112266, -6.4796114)
+
+[node name="floor 34" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8734493, 0.74112266, -8.465245)
+
+[node name="floor 35" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.878319, 0.74112266, -10.438732)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="floor 35"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor 35/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3.5651531)
+shape = SubResource("WorldBoundaryShape3D_l7kym")
+
+[node name="floor 36" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.882532, 0.74645334, -12.281805)
+
+[node name="floor 5" parent="floor 36" instance=ExtResource("1_g040q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0034275055, -0.004619777, -1.9096947)
+
+[node name="floor 7" parent="floor 36" instance=ExtResource("1_g040q")]
+transform = Transform3D(1.9609663, 0, 0, 0, 1, 0, 0, 0, 2.0017762, 1.9452515, 0.005233228, 5.7340407)
+
+[node name="floor 22" parent="floor 36" instance=ExtResource("1_g040q")]
+transform = Transform3D(1.8270068, 0, 0, 0, 1, 0, 0, 0, 1, 1.8729334, 0.0021981597, 3.7149458)
+
+[node name="floor 23" parent="floor 36" instance=ExtResource("1_g040q")]
+transform = Transform3D(1.8866951, 0, 0, 0, 1, 0, 0, 0, 1, 1.916029, 0.0034996867, 1.7933273)
+
+[node name="floor 24" parent="floor 36" instance=ExtResource("1_g040q")]
+transform = Transform3D(1.9486911, 0, 0, 0, 1, 0, 0, 0, 1, 1.9070473, -0.0007109046, 0.0029935837)
+
+[node name="floor 5" parent="floor 36/floor 24" instance=ExtResource("1_g040q")]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 3.802935, 0.0034284592, -0.004619777, -1.8507118)
+
+[node name="wall 6" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.012653284, 0, 0.99991995, 0, 1, 0, -0.99991995, 0, 0.012653284, -5.1897807, 0.7411226, -6.4383497)
+
+[node name="wall 7" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.012653284, 0, 0.99991995, 0, 1, 0, -0.99991995, 0, 0.012653284, -5.1767635, 0.7411226, -8.420586)
+
+[node name="wall 8" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.012653284, 0, 0.99991995, 0, 1, 0, -0.99991995, 0, 0.012653284, -5.1577163, 0.7411226, -10.364483)
+
+[node name="wall 9" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.012653284, 0, 0.99991995, 0, 1, 0, -0.99991995, 0, 0.012653284, -5.121954, 0.7412179, -12.156049)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="wall 9"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall 9/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7427349, 1.10889, -0.26517868)
+shape = SubResource("BoxShape3D_6c2d0")
+
+[node name="wall 10" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.012653284, 0, 0.99991995, 0, 1, 0, -0.99991995, 0, 0.012653284, -5.108937, 0.7411226, -14.138285)
+
+[node name="wall 11" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.012653284, 0, 0.99991995, 0, 1, 0, -0.99991995, 0, 0.012653284, -5.0898895, 0.7411226, -16.082182)
+
+[node name="wall 12" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.99833477, 0, 0.057686042, 0, 1, 0, -0.057686042, 0, 0.99833477, -4.1481304, 0.7411226, -17.324566)
+
+[node name="wall 13" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.99833477, 0, 0.057686042, 0, 1, 0, -0.057686042, 0, 0.99833477, -2.1698866, 0.7411226, -17.450958)
+
+[node name="wall 14" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.99833477, 0, 0.057686042, 0, 1, 0, -0.057686042, 0, 0.99833477, -0.22946107, 0.7411226, -17.568642)
+
+[node name="wall 15" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.99833477, 0, 0.057686042, 0, 1, 0, -0.057686042, 0, 0.99833477, 1.7011135, 0.7411226, -17.658148)
+
+[node name="wall 16" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.99833477, 0, 0.057686042, 0, 1, 0, -0.057686042, 0, 0.99833477, 3.6793573, 0.75107354, -17.78454)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="wall 16"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall 16/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.053019047, 1.1765051, -0.060920715)
+shape = SubResource("BoxShape3D_r8k38")
+
+[node name="wall 17" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.99833477, 0, 0.057686042, 0, 1, 0, -0.057686042, 0, 0.99833477, 5.6197824, 0.7411226, -17.902224)
+
+[node name="wall 18" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.99833477, 0, 0.057686042, 0, 1, 0, -0.057686042, 0, 0.99833477, -4.1481304, 0.7411226, -17.324566)
+
+[node name="wall 19" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.99833477, 0, 0.057686042, 0, 1, 0, -0.057686042, 0, 0.99833477, -2.1698866, 0.7411226, -17.450958)
+
+[node name="wall 20" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.99833477, 0, 0.057686042, 0, 1, 0, -0.057686042, 0, 0.99833477, -0.22946107, 0.7411226, -17.568642)
+
+[node name="wall 21" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.99833477, 0, 0.057686042, 0, 1, 0, -0.057686042, 0, 0.99833477, 7.2773542, 0.7411226, -17.98568)
+
+[node name="wall 22" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.99833477, 0, 0.057686042, 0, 1, 0, -0.057686042, 0, 0.99833477, 9.255598, 0.7411226, -18.112072)
+
+[node name="wall 23" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.9983418, 0, 0.057564024, 0, 1, 0, -0.057564024, 0, 0.9983418, 11.27032, 0.7411226, -18.229755)
+
+[node name="wall 24" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(-0.019162554, 0, -0.9998164, 0, 1, 0, 0.9998164, 0, -0.019162554, 12.0465, 0.7411226, -17.115864)
+
+[node name="wall 25" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(-0.019162554, 0, -0.9998164, 0, 1, 0, 0.9998164, 0, -0.019162554, 12.020578, 0.7411226, -15.133755)
+
+[node name="wall 26" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(-0.019162554, 0, -0.9998164, 0, 1, 0, 0.9998164, 0, -0.019162554, 11.988877, 0.7411226, -13.190022)
+
+[node name="wall 27" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(-0.019162554, 0, -0.9998164, 0, 1, 0, 0.9998164, 0, -0.019162554, 11.949902, 0.7580667, -11.230305)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="wall 27"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall 27/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23535728, 1.1475005, -0.09173584)
+shape = SubResource("BoxShape3D_dvfej")
+
+[node name="wall 28" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(-0.019162554, 0, -0.9998164, 0, 1, 0, 0.9998164, 0, -0.019162554, 11.92398, 0.7411226, -9.248196)
+
+[node name="wall 29" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(-0.019162554, 0, -0.9998164, 0, 1, 0, 0.9998164, 0, -0.019162554, 11.892279, 0.7411226, -7.3044634)
+
+[node name="wall 30" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(-0.021955159, 0, -0.9970238, 0, 1, 0, 1.1455221, 0, -0.019109031, 11.85051, 0.7411226, -5.2878027)
+
+[node name="wall 31" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(-0.99999875, 0, -0.0016406383, 0, 1, 0, 0.0016406383, 0, -0.99999875, 10.908388, 0.7411226, -4.1686573)
+
+[node name="wall 32" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(-0.99999875, 0, -0.0016406383, 0, 1, 0, 0.0016406383, 0, -0.99999875, 8.911032, 0.7411226, -4.17702)
+
+[node name="wall 33" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(-0.99999875, 0, -0.0016406383, 0, 1, 0, 0.0016406383, 0, -0.99999875, 6.9518785, 0.5180815, -4.1811132)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="wall 33"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall 33/StaticBody3D"]
+transform = Transform3D(0.9999792, 0, -1.46683306e-08, 0, 1, 0, 1.46683306e-08, 0, 0.9999792, 0.10062599, 1.1493106, 0)
+shape = SubResource("BoxShape3D_1h15r")
+
+[node name="wall 34" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(-0.99999875, 0, -0.0016406383, 0, 1, 0, 0.0016406383, 0, -0.99999875, 5.004203, 0.56756324, -4.1839275)
+
+[node name="wall 34" parent="wall 34" instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.9998438, 0, -0.017661666, 0, 1, 0, 0.017661666, 0, 0.9998438, 9.141874, 0.01882708, 1.3605776)
+
+[node name="wall 34" parent="wall 34/wall 34" instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.9998438, 0, -0.01766166, 0, 1, 0, 0.01766166, 0, 0.9998438, -1.9484191, 0.0059859753, -0.018422604)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="wall 34/wall 34"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall 34/wall 34/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9876039, 1.1774373, -0.106238365)
+shape = SubResource("BoxShape3D_htd1p")
+
+[node name="wall corner" parent="." instance=ExtResource("5_wo7ye")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7575817, 0.81695145, -4.1930447)
+
+[node name="wall corner" parent="wall corner" instance=ExtResource("5_wo7ye")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 2.112617, -3.1447754, -0.03577888, -0.49237347)
+
+[node name="wall 36" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(-0.019162554, 0, -0.9998164, 0, 1, 0, 0.9998164, 0, -0.019162554, 1.5720394, 0.7411226, -2.904644)
+
+[node name="wall 38" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.015951628, 0, -0.99987274, 0, 1, 0, 0.99987274, 0, 0.015951628, 1.6442573, 0.6632208, 2.549659)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="wall 38"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall 38/StaticBody3D"]
+transform = Transform3D(1.0000967, 0, -2.7939677e-07, 0, 1, 0, 2.7939677e-07, 0, 1.0000967, -1.7902563, 1.496145, -0.1465609)
+shape = SubResource("BoxShape3D_oy0vs")
+
+[node name="wall 39" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.015951628, 0, -0.99987274, 0, 1, 0, 0.99987274, 0, 0.015951628, 1.6442573, 0.7411226, 1.0294218)
+
+[node name="CharacterBody3D" parent="." instance=ExtResource("5_wyvyr")]
+transform = Transform3D(-0.5, 0, -7.54979e-08, 0, 0.5, 0, 7.54979e-08, 0, -0.5, -0.009872645, 0.963477, 4.7501655)
+
+[node name="wd" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_wo7ye")
+
+[node name="wall 5" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.6278797, 0.7310043, -0.97171474)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="wall 5"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall 5/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.76107, 1.0662858, -0.21205819)
+shape = SubResource("BoxShape3D_hb0vp")
+
+[node name="wall 37" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.012653284, 0, 0.99991995, 0, 1, 0, -0.99991995, 0, 0.012653284, -1.1517276, 0.78263575, -1.4337392)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="wall 37"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall 37/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.47670966, 1.0662858, -0.21205795)
+shape = SubResource("BoxShape3D_hb0vp")
+
+[node name="wall 35" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(-0.99999875, 0, -0.0016406383, 0, 1, 0, 0.0016406383, 0, -0.99999875, 3.0150926, 0.5754206, -4.1866207)
+
+[node name="wall 40" parent="." instance=ExtResource("4_l7kym")]
+transform = Transform3D(0.050767194, 0, 0.9987103, 0, 1, 0, -0.9987103, 0, 0.050767194, -1.0963658, 0.7788969, -3.4139137)
+
+[node name="floor 37" parent="." instance=ExtResource("1_g040q")]
+transform = Transform3D(1.9712125, 0, 0, 0, 1, 0, 0, 0, 3.4389508, 1.9643927, 0.7531189, -14.1915)
+
+[node name="wall_doorway2" parent="." instance=ExtResource("5_l7kym")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0.10413194, 0.87419, 5.4916463)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="wall_doorway2"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="wall_doorway2/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.030578583, 2.014576, 0)
+shape = SubResource("BoxShape3D_fjqsu")
+
+[node name="ceiling_tile6" parent="." instance=ExtResource("6_hb0vp")]
+transform = Transform3D(4.4084997, 0, 0, 0, 1, 0, 0, 0, 1.4222529, 3.3607035, 2.7943504, -15.516367)
+
+[node name="ceiling_tile7" parent="." instance=ExtResource("6_hb0vp")]
+transform = Transform3D(4.4084997, 0, 0, 0, 1, 0, 0, 0, 1.4222529, 3.1826134, 2.805483, -10.493111)
+
+[node name="ceiling_tile8" parent="." instance=ExtResource("6_hb0vp")]
+transform = Transform3D(4.4084997, 0, 0, 0, 1, 0, 0, 0, 1.4222529, 3.3098335, 2.83859, -7.053339)
+
+[node name="ceiling_tile9" parent="." instance=ExtResource("6_hb0vp")]
+transform = Transform3D(-1.16859816e-07, 0, -0.8368541, 0, 1, 0, 2.673441, 0, -3.658005e-08, 0.15891552, 2.7649705, 0.55918264)
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5681233, 0.48895484, -10.385225)
+navigation_mesh = SubResource("NavigationMesh_l7kym")
+
+[node name="CharacterBody3D2" parent="." instance=ExtResource("7_l7kym")]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, -2.5681233, 0.8695615, -10.385225)

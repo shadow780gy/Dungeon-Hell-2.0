@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dwm4sb476q3e7"
+path="res://.godot/imported/floor_foundation_diagonal_corner.obj-6a4816a71f7d4883c4c48fdbf6ea1e50.mesh"
+
+[deps]
+
+files=["res://.godot/imported/floor_foundation_diagonal_corner.obj-6a4816a71f7d4883c4c48fdbf6ea1e50.mesh"]
+
+source_file="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/obj/floor_foundation_diagonal_corner.obj"
+dest_files=["res://.godot/imported/floor_foundation_diagonal_corner.obj-6a4816a71f7d4883c4c48fdbf6ea1e50.mesh", "res://.godot/imported/floor_foundation_diagonal_corner.obj-6a4816a71f7d4883c4c48fdbf6ea1e50.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

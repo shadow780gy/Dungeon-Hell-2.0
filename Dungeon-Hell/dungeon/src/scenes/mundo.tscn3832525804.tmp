@@ -1,0 +1,156 @@
+[gd_scene load_steps=18 format=3 uid="uid://clnjr060tjm80"]
+
+[ext_resource type="PackedScene" uid="uid://3sa4tw243l7e" path="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/fbx/floor_wood_large.fbx" id="1_x355f"]
+[ext_resource type="PackedScene" uid="uid://crr7yksnxvj5u" path="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/fbx/wall_arched.fbx" id="2_aakig"]
+[ext_resource type="PackedScene" uid="uid://dwyakglv5v1dd" path="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/fbx/pillar_decorated.fbx" id="3_x1yf2"]
+[ext_resource type="PackedScene" uid="uid://c10ttg4ompe4c" path="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/fbx/torch_lit.fbx" id="5_60xvl"]
+[ext_resource type="PackedScene" uid="uid://c6lmxup7ydkjp" path="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/fbx/wall_corner_scaffold.fbx" id="6_x3fj6"]
+[ext_resource type="PackedScene" uid="uid://85k4y6j5umbp" path="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/fbx/wall_doorway_scaffold.fbx" id="7_n6xsx"]
+[ext_resource type="PackedScene" uid="uid://blgqsxb7uwp0r" path="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/fbx/barrel_small_stack.fbx" id="8_3f1pk"]
+[ext_resource type="PackedScene" uid="uid://mwm2ugvdjxgq" path="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/fbx/barrel_large_decorated.fbx" id="9_xkte6"]
+[ext_resource type="PackedScene" uid="uid://ddfuhfnvp0nay" path="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/fbx/chest.fbx" id="10_ksn6j"]
+[ext_resource type="PackedScene" uid="uid://c4564nkh3bljx" path="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/fbx/coin_stack_medium.fbx" id="11_ga14h"]
+[ext_resource type="PackedScene" uid="uid://ci0dn76m6gvlx" path="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/fbx/crates_stacked.fbx" id="12_6plei"]
+[ext_resource type="PackedScene" uid="uid://kwuulsa67tk0" path="res://entorno/KayKit_DungeonRemastered_1.1_FREE/Assets/fbx/ceiling_tile.fbx" id="13_jeq5v"]
+[ext_resource type="PackedScene" uid="uid://bs414lp1a36xx" path="res://src/scenes/character_body_3d.tscn" id="13_x355f"]
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_t32v1"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rugkn"]
+
+[sub_resource type="Sky" id="Sky_r122g"]
+sky_material = SubResource("ProceduralSkyMaterial_rugkn")
+
+[sub_resource type="Environment" id="Environment_x4uf2"]
+background_energy_multiplier = 7.36
+sky = SubResource("Sky_r122g")
+
+[node name="mundo" type="Node3D"]
+
+[node name="floor_wood_large" parent="." instance=ExtResource("1_x355f")]
+transform = Transform3D(2.3099937, 0, 0, 0, 1, 0, 0, 0, 1.5629079, -9.247378, -0.29005766, -2.993879)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="floor_wood_large"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor_wood_large/StaticBody3D"]
+shape = SubResource("WorldBoundaryShape3D_t32v1")
+
+[node name="wall_arched" parent="floor_wood_large/StaticBody3D/CollisionShape3D" instance=ExtResource("2_aakig")]
+transform = Transform3D(-0.012297366, 0, 0.536264, 0, 1, 0, -1.4438025, 0, -0.0045675403, -5.8048067, 0.070014, -5.5892124)
+
+[node name="pillar_decorated" parent="." instance=ExtResource("3_x1yf2")]
+transform = Transform3D(-0.9332736, 0, 0.3591663, 0, 1, 0, -0.3591663, 0, -0.9332736, -21.47082, -0.21952939, 11.963447)
+
+[node name="torch_lit" parent="." instance=ExtResource("5_60xvl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.429348, 1.8872414, -9.54838)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="torch_lit"]
+environment = SubResource("Environment_x4uf2")
+
+[node name="wall_corner_scaffold" parent="." instance=ExtResource("6_x3fj6")]
+transform = Transform3D(0.029909015, 0, -0.89844924, 0, 1, 0, 2.7817976, 0, 0.009659853, -4.8089223, -0.2549615, 13.851141)
+
+[node name="wall_doorway_scaffold" parent="." instance=ExtResource("7_n6xsx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.714352, -0.18730044, 12.543003)
+
+[node name="floor_wood_large2" parent="." instance=ExtResource("1_x355f")]
+transform = Transform3D(2.3099937, 0, 0, 0, 1, 0, 0, 0, 1.5629079, -9.247378, -0.29005766, -9.218712)
+
+[node name="floor_wood_large3" parent="." instance=ExtResource("1_x355f")]
+transform = Transform3D(2.3099937, 0, 0, 0, 1, 0, 0, 0, 1.5629079, -18.352913, -0.29005766, -2.993879)
+
+[node name="floor_wood_large4" parent="." instance=ExtResource("1_x355f")]
+transform = Transform3D(2.3099937, 0, 0, 0, 1, 0, 0, 0, 1.5629079, -18.337246, -0.29005766, -9.252751)
+
+[node name="floor_wood_large5" parent="." instance=ExtResource("1_x355f")]
+transform = Transform3D(2.3099937, 0, 0, 0, 1, 0, 0, 0, 1.5629079, -9.247378, -0.29005766, 3.2154634)
+
+[node name="floor_wood_large6" parent="." instance=ExtResource("1_x355f")]
+transform = Transform3D(2.3099937, 0, 0, 0, 1, 0, 0, 0, 1.5629079, -18.354277, -0.29005766, 3.2521012)
+
+[node name="floor_wood_large7" parent="." instance=ExtResource("1_x355f")]
+transform = Transform3D(2.3099937, 0, 0, 0, 1, 0, 0, 0, 1.5629079, -9.247378, -0.29005766, 9.45577)
+
+[node name="floor_wood_large8" parent="." instance=ExtResource("1_x355f")]
+transform = Transform3D(2.3099937, 0, 0, 0, 1, 0, 0, 0, 1.5629079, -18.365862, -0.29005766, 9.453882)
+
+[node name="floor_wood_large9" parent="." instance=ExtResource("1_x355f")]
+transform = Transform3D(2.3099937, 0, 0, 0, 1, 0, 0, 0, 1.5629079, -9.247378, -0.29005766, -15.489756)
+
+[node name="floor_wood_large10" parent="." instance=ExtResource("1_x355f")]
+transform = Transform3D(2.3099937, 0, 0, 0, 1, 0, 0, 0, 1.5629079, -18.301208, -0.30769515, -15.495358)
+
+[node name="wall_doorway_scaffold2" parent="." instance=ExtResource("7_n6xsx")]
+transform = Transform3D(1.2507062, 0, 0, 0, 1, 0, 0, 0, 1, -18.470314, -0.19737846, 12.543003)
+
+[node name="wall_doorway_scaffold3" parent="." instance=ExtResource("7_n6xsx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.2496405, -0.25658524, 12.543003)
+
+[node name="wall_corner_scaffold2" parent="." instance=ExtResource("6_x3fj6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.0568886, -0.20254898, -18.153189)
+
+[node name="wall_arched2" parent="." instance=ExtResource("2_aakig")]
+transform = Transform3D(2.310623, 0, 0, 0, 1, 0, 0, 0, 1, -11.608572, -0.17500389, -18.114292)
+
+[node name="wall_arched3" parent="." instance=ExtResource("2_aakig")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.222145, -0.18346596, -18.138435)
+
+[node name="wall_corner_scaffold3" parent="." instance=ExtResource("6_x3fj6")]
+transform = Transform3D(-0.0150723485, 0, 1.2578135, 0, 1, 0, -0.9959822, 0, -0.019034678, -22.679707, -0.21492314, -18.177946)
+
+[node name="wall_arched4" parent="." instance=ExtResource("2_aakig")]
+transform = Transform3D(-0.025805812, 0, 1.0149575, 0, 1, 0, -3.029795, 0, -0.008644734, -22.707455, -0.22045624, -1.4595358)
+
+[node name="wall_arched5" parent="." instance=ExtResource("2_aakig")]
+transform = Transform3D(-0.025805812, 0, 1.0149575, 0, 1, 0, -3.029795, 0, -0.008644734, -22.707455, -0.22045624, 6.713868)
+
+[node name="pillar_decorated2" parent="." instance=ExtResource("3_x1yf2")]
+transform = Transform3D(-0.99994826, 0, -0.0101750195, 0, 1, 0, 0.0101750195, 0, -0.99994826, -15.34875, -0.21952939, 12.735582)
+
+[node name="pillar_decorated4" parent="." instance=ExtResource("3_x1yf2")]
+transform = Transform3D(-0.99999577, 0, 0.0029322207, 0, 1, 0, -0.0029322207, 0, -0.99999577, -9.970596, -0.21952939, 12.683648)
+
+[node name="wall_arched6" parent="." instance=ExtResource("2_aakig")]
+transform = Transform3D(-0.025805812, 0, 1.0149575, 0, 1, 0, -3.029795, 0, -0.008644734, -5.0029716, -0.22045624, -10.095239)
+
+[node name="wall_arched7" parent="." instance=ExtResource("2_aakig")]
+transform = Transform3D(-0.026726248, 0, 1.0152658, 0, 1, 0, -3.137861, 0, -0.008647359, -4.883482, -0.22045624, 2.1867838)
+
+[node name="barrel_small_stack" parent="." instance=ExtResource("8_3f1pk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.141968, -0.2542715, -17.034748)
+
+[node name="barrel_large_decorated" parent="." instance=ExtResource("9_xkte6")]
+transform = Transform3D(-0.41078246, 0, -0.9117334, 0, 1, 0, 0.9117334, 0, -0.41078246, -6.593828, -0.33100998, -1.5280855)
+
+[node name="chest" parent="." instance=ExtResource("10_ksn6j")]
+transform = Transform3D(0.6215718, 0, -0.7833572, 0, 1, 0, 0.7833572, 0, 0.6215718, -6.4568086, -0.10441959, -17.483582)
+
+[node name="coin_stack_medium" parent="." instance=ExtResource("11_ga14h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.03089, -0.23197106, -4.6623797)
+
+[node name="crates_stacked" parent="." instance=ExtResource("12_6plei")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.611249, -0.29843485, -11.027295)
+
+[node name="ceiling_tile" parent="." instance=ExtResource("13_jeq5v")]
+transform = Transform3D(4.4981933, 0, 0, 0, 1, 0, 0, 0, 1.4222529, -13.938599, 3.879534, -14.979643)
+
+[node name="ceiling_tile2" parent="." instance=ExtResource("13_jeq5v")]
+transform = Transform3D(4.4627185, 0, 0, 0, 1, 0, 0, 0, 1.4222529, -13.938599, 3.879534, -9.420771)
+
+[node name="ceiling_tile3" parent="." instance=ExtResource("13_jeq5v")]
+transform = Transform3D(4.531681, 0, 0, 0, 1, 0, 0, 0, 1.4222529, -13.938599, 3.879534, -3.8392057)
+
+[node name="ceiling_tile4" parent="." instance=ExtResource("13_jeq5v")]
+transform = Transform3D(4.4756174, 0, 0, 0, 1, 0, 0, 0, 1.4222529, -13.938599, 3.879534, 1.7784388)
+
+[node name="ceiling_tile5" parent="." instance=ExtResource("13_jeq5v")]
+transform = Transform3D(4.448712, 0, 0, 0, 1, 0, 0, 0, 1.4222529, -13.938599, 3.879534, 7.4210835)
+
+[node name="ceiling_tile6" parent="." instance=ExtResource("13_jeq5v")]
+transform = Transform3D(4.4084997, 0, 0, 0, 1, 0, 0, 0, 1.4222529, -13.938599, 3.879534, 10.589851)
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(-0.99568915, 0, 0.09275302, 0, 1, 0, -0.09275302, 0, -0.99568915, -14.424069, 0.8530922, -0.9770508)
+
+[node name="CharacterBody3D" parent="." instance=ExtResource("13_x355f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.635457, 0, 0.85876274)
